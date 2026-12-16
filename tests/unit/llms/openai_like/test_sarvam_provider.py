@@ -158,6 +158,7 @@ SARVAM_MODELS: Final = (
     "sarvam/gemma4",
     "sarvam/deepseekv4.1-flash-1017",
     "sarvam/deepseekv4.1-flash-1017-interactive",
+    "sarvam/deepseekv4.1-flash-1214",
 )
 
 
@@ -468,6 +469,7 @@ class TestSarvamCostMap:
         (
             "sarvam/deepseekv4.1-flash-1017",
             "sarvam/deepseekv4.1-flash-1017-interactive",
+            "sarvam/deepseekv4.1-flash-1214",
         ),
     )
     def test_deepseek_skus_bill_at_their_own_rates(self, model: str) -> None:

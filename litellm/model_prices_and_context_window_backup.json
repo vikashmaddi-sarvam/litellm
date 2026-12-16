@@ -67067,6 +67067,27 @@
         "supports_video_input": false,
         "supports_vision": true
     },
+    "sarvam/deepseekv4.1-flash-1214": {
+        "cache_read_input_token_cost": 2.659574468e-09,
+        "comment": "These are Sarvam's introductory rates, billed through the end of 2026. Update on 2026-12-31 when the promotion ends.",
+        "input_cost_per_token": 1.489361702e-07,
+        "litellm_provider": "sarvam",
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 1048576,
+        "mode": "chat",
+        "output_cost_per_token": 5.851063830e-07,
+        "source": "https://www.sarvam.ai/token-factory/pricing",
+        "supports_audio_input": false,
+        "supports_function_calling": true,
+        "supports_parallel_function_calling": true,
+        "supports_prompt_caching": true,
+        "supports_reasoning": true,
+        "supports_response_schema": true,
+        "supports_system_messages": true,
+        "supports_tool_choice": true,
+        "supports_video_input": false,
+        "supports_vision": true
+    },
     "tts-1-1106": {
         "input_cost_per_character": 1.5e-05,
         "litellm_provider": "openai",
